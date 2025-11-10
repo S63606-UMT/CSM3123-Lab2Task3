@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">S63606_Lab2_Task3</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="hint_email">you@example.com</string>
+    <string name="hint_password">Minimum 6 characters</string>
+    <string name="switch_newsletter">Subscribe to newsletter</string>
+    <string name="label_interest">Interest</string>
+    <string name="btn_create">Create Account</string>
+    <string name="seek_label">Text Size</string>
+</resources>
